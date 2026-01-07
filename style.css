@@ -96,5 +96,26 @@ body {
     border-top: 2px solid var(--accent-color);
     height: 40px;
     translate: 50%;
+    margin-top: 1rem;
+    cursor: pointer;
+  }
+  .second-text-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+    font-family: var(--secondary-font-family);
+    padding: 10px;
+    border-bottom: 1px solid rgb(127, 120, 114);
+  }
+  .main-text h3 {
+    font-size: 0.6rem;
+    color: var(--text-color);
+    margin-bottom: 0.2rem;
+  }
+  .second-text-wrapper .main-text p {
+    font-size: 0.7rem;
+    color: #fff;
+    margin-bottom: 1rem;
   }
 }
