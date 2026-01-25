@@ -17,105 +17,104 @@
 body {
   background-color: var(--background-color);
 }
-@media (max-width: 480px) {
-  .nav-container {
-    padding: 10px 20px;
-    background-color: #fff;
-    max-width: 350px;
-    min-height: 200px;
-    margin: 1rem auto;
-    border-radius: 15px;
-    z-index: 0;
-    position: relative;
-    flex-wrap: wrap;
-  }
-  .nav-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
-  .nav-container img {
-    width: 50px;
-    height: 50px;
-    border-radius: 80%;
-    cursor: pointer;
-  }
-  .svg {
-    fill: var(--text-color);
-    cursor: pointer;
-  }
-  .svg:hover {
-    fill: var(--primary-color);
-    transition: all 0.3s ease-in-out;
-  }
-  .nav-container img:hover {
-    transform: scale(1.1);
-    transition: all 0.3s ease-in-out;
-  }
-  .nav-heading {
-    font-family: var(--font-family);
-    color: var(--primary-color);
-    font-size: 1.5rem;
-    font-weight: 600;
-    margin-top: 10px;
-  }
-  /* main styles */
-  .main-container {
-    padding: 10px 20px;
-    background-color: var(--primary-color);
-    width: 350px;
-    height: 70vh;
-    border-radius: 15px;
-    position: absolute;
-    bottom: 40px;
-    translate: -50%;
-    left: 50%;
-    z-index: 1;
-  }
-  .main-contents {
-    display: flex;
-    justify-content: space-between;
-    margin-top: 20px;
-    font-family: var(--secondary-font-family);
-    color: var(--accent-color);
-    font-size: 0.8rem;
-    padding: 0 0.5rem;
-  }
-  .main-heading h1 {
-    font-weight: lighter;
-    letter-spacing: 2px;
-    margin-bottom: 1rem;
-  }
-  .main-contents p {
-    color: #fff;
-    font-size: 0.7rem;
-  }
-  .main-svg-icon svg {
-    fill: var(--accent-color);
-    border-radius: 50px;
-    border-top: 2px solid var(--accent-color);
-    height: 40px;
-    translate: 50%;
-    margin-top: 1rem;
-    cursor: pointer;
-  }
-  .second-text-wrapper {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-top: 1rem;
-    font-family: var(--secondary-font-family);
-    padding: 10px;
-    border-bottom: 1px solid rgb(127, 120, 114);
-  }
-  .main-text h3 {
-    font-size: 0.6rem;
-    color: var(--text-color);
-    margin-bottom: 0.2rem;
-  }
-  .second-text-wrapper .main-text p {
-    font-size: 0.7rem;
-    color: #fff;
-    margin-bottom: 1rem;
-  }
+
+.nav-container {
+  padding: 10px 20px;
+  background-color: #fff;
+  max-width: 350px;
+  min-height: 200px;
+  margin: 1rem auto;
+  border-radius: 15px;
+  z-index: 0;
+  position: relative;
+  flex-wrap: wrap;
+}
+.nav-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav-container img {
+  width: 50px;
+  height: 50px;
+  border-radius: 80%;
+  cursor: pointer;
+}
+.svg {
+  fill: var(--text-color);
+  cursor: pointer;
+}
+.svg:hover {
+  fill: var(--primary-color);
+  transition: all 0.3s ease-in-out;
+}
+.nav-container img:hover {
+  transform: scale(1.1);
+  transition: all 0.3s ease-in-out;
+}
+.nav-heading {
+  font-family: var(--font-family);
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 10px;
+}
+/* main styles */
+.main-container {
+  padding: 10px 20px;
+  background-color: var(--primary-color);
+  width: 350px;
+  height: 70vh;
+  border-radius: 15px;
+  position: absolute;
+  bottom: 40px;
+  translate: -50%;
+  left: 50%;
+  z-index: 1;
+}
+.main-contents {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  font-family: var(--secondary-font-family);
+  color: var(--accent-color);
+  font-size: 0.8rem;
+  padding: 0 0.5rem;
+}
+.main-heading h1 {
+  font-weight: lighter;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+}
+.main-contents p {
+  color: #fff;
+  font-size: 0.7rem;
+}
+.main-svg-icon svg {
+  fill: var(--accent-color);
+  border-radius: 50px;
+  border-top: 2px solid var(--accent-color);
+  height: 40px;
+  translate: 50%;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+.second-text-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  font-family: var(--secondary-font-family);
+  padding: 10px;
+  border-bottom: 1px solid rgb(127, 120, 114);
+}
+.main-text h3 {
+  font-size: 0.6rem;
+  color: var(--text-color);
+  margin-bottom: 0.2rem;
+}
+.second-text-wrapper .main-text p {
+  font-size: 0.7rem;
+  color: #fff;
+  margin-bottom: 1rem;
 }
